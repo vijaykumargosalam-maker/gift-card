@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giftify - Gift Cards & Coupons</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🎁 Giftify</h2>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cards">Gift Cards</a>
+        <a href="#coupons">Coupons</a>
+        <a href="#about">About</a>
+    </nav>
+
+    <button class="login-btn" onclick="showLogin()">Login</button>
+</header>
+
+<section class="hero" id="home">
+    <h1>Give Happiness. Share Rewards.</h1>
+    <p>Discover amazing gift cards and exclusive discount coupons.</p>
+    <a href="#cards" class="main-btn">Explore Gift Cards</a>
+</section>
+
+<section id="cards">
+    <h2 class="section-title">Popular Gift Cards</h2>
+
+    <div class="container">
+
+        <div class="card">
+            <div class="card-img amazon">AMAZON</div>
+            <h3>Amazon Gift Card</h3>
+            <p>₹500 Gift Card</p>
+            <button onclick="claimCard('Amazon Gift Card')">Claim Now</button>
+        </div>
+
+        <div class="card">
+            <div class="card-img flipkart">FLIPKART</div>
+            <h3>Flipkart Gift Card</h3>
+            <p>₹1000 Gift Card</p>
+            <button onclick="claimCard('Flipkart Gift Card')">Claim Now</button>
+        </div>
+
+        <div class="card">
+            <div class="card-img food">SWIGGY</div>
+            <h3>Swiggy Gift Card</h3>
+            <p>₹300 Gift Card</p>
+            <button onclick="claimCard('Swiggy Gift Card')">Claim Now</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="coupons">
+    <h2 class="section-title">Available Coupons</h2>
+
+    <div class="container">
+
+        <div class="coupon">
+            <h3>20% OFF</h3>
+            <p>Get 20% discount on shopping.</p>
+            <h4>Code: SAVE20</h4>
+            <button onclick="copyCoupon('SAVE20')">Copy Code</button>
+        </div>
+
+        <div class="coupon">
+            <h3>₹100 OFF</h3>
+            <p>Get ₹100 discount on your order.</p>
+            <h4>Code: GIFT100</h4>
+            <button onclick="copyCoupon('GIFT100')">Copy Code</button>
+        </div>
+
+        <div class="coupon">
+            <h3>10% OFF</h3>
+            <p>Enjoy 10% discount on purchases.</p>
+            <h4>Code: WELCOME10</h4>
+            <button onclick="copyCoupon('WELCOME10')">Copy Code</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="redeem">
+    <h2>Redeem Your Coupon</h2>
+    <p>Enter your coupon code below.</p>
+
+    <input type="text" id="couponInput" placeholder="Enter coupon code">
+    <button onclick="redeemCoupon()">Redeem</button>
+
+    <p id="result"></p>
+</section>
+
+<section id="about" class="about">
+    <h2>About Giftify</h2>
+    <p>
+        Giftify is a gift card and coupon management platform
+        that helps users discover rewards and special discounts.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Giftify | College Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
